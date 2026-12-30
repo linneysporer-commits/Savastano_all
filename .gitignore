@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data/inbox/
+data/out/
+data/downloads/
+data/state.json
+data/seen_news.json
